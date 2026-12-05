@@ -40,7 +40,7 @@ public :
 
 
 int main() {
-    L1 a(3.25, 39.37);   // 5 foot 6 inch
+    L1 a(3, 39);   // 5 foot 6 inch
     L2 b(1, 100);  // 2 meters 30 cm
 
     add(a, b);
