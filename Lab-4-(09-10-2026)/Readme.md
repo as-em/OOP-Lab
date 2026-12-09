@@ -4,4 +4,7 @@
 2. Write a c++ program implementing a friend function that will
    add two different length from two different classes & print it in a single unit length.
 
-3. Find factorial using constructor.
+3. Write a c++ program implementing a friend function that will
+   swap private data members of 2 classes .
+   
+5. Find factorial using constructor.
